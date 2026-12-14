@@ -201,7 +201,7 @@ y = df["winner"]
 
 ## 📜 License
 
-MIT License (see `LICENSE`).
+Copyright © 2026 Khalil Ayeb. All rights reserved for my original contributions. [Request written permission](https://github.com/ayebkalil/league-prediction-project/issues/new) before reusing my work unless an existing license or applicable law permits it. Earlier MIT grants remain valid for the material they cover. See the [copyright notice](LICENSE).
 
 ## 🤝 Contributing
 
